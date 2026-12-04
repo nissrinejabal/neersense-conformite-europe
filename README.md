@@ -1,8 +1,14 @@
+> **TL;DR** — EU compliance gap analysis of a fictitious ISO 27001-certified company (NIS2, GDPR, Cyber Resilience Act, eIDAS), with an AI-use policy, post-quantum readiness and a 5-action roadmap.
+
 # Conformité européenne – NeerSense à la conquête de l'Europe
 
 Étude de cas fictive · Nissrine Jabal · MSc 2 Management de la Cybersécurité (ECE Paris)
 
 Ce projet analyse la conformité de **NeerSense**, une entreprise fictive de compteurs d'eau connectés (cloud NeerView, service managé NeerCare, boîtier NeerEdge), certifiée ISO 27001 et qui s'implante en Europe. Il répond à une question : *ce que le certificat ISO 27001 ne couvre pas — et nos 5 priorités*. Aucune donnée réelle n'est utilisée.
+
+## Objectif
+
+Montrer ce que le certificat ISO 27001 ne couvre pas face aux textes européens, et en tirer 5 priorités.
 
 ## Résultats en bref
 
@@ -52,6 +58,12 @@ Ce projet analyse la conformité de **NeerSense**, une entreprise fictive de com
 - La capacité à articuler ISO 27001 avec les textes européens (NIS2, RGPD, CRA, eIDAS, AI Act).
 - La production de livrables de conseil : synthèse pour la direction, tableaux d'écarts, plan d'actions priorisé.
 - Un regard sur les sujets émergents : gouvernance de l'IA et migration post-quantique.
+
+## Ce que j'ai appris
+
+- Une certification ISO 27001 ne suffit pas à couvrir NIS2, le CRA ou eIDAS : il faut une analyse d'écarts texte par texte.
+- Traduire des exigences réglementaires en actions concrètes et priorisées pour une direction.
+- Intégrer des sujets émergents (gouvernance de l'IA, cryptographie post-quantique) dans une feuille de route GRC.
 
 ## Références
 
